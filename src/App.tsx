@@ -1,6 +1,7 @@
 import { Routes, Route, Link } from "react-router-dom";
 import { items } from "./data/content";
 import { Shop } from "./components/Shop";
+import { Checkout } from "./components/Checkout";
 
 function Home() {
   return (
@@ -38,6 +39,7 @@ export default function App() {
       <Route path="/" element={<Home />} />
       <Route path="/more" element={<More />} />
         <Route path="/shop" element={<Shop />} />
+      <Route path="/checkout" element={<Checkout />} />
     </Routes>
   );
 }
